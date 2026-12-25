@@ -1,0 +1,10 @@
+const list = `
+cat dog sun map key cup hat bee owl fox ant egg ice jam net pen bus car bed box arm ear eye leg lip toe sky sea mud oak elm fig nut pie tea bat cow hen pig rat ram yak cod eel gem ink jar kit log mat pan pot rug tap tin van web
+tree fish bird moon star rain snow wind leaf rose lion wolf bear deer frog duck goat crab seal swan milk rice cake salt soup corn bean lime pear plum kite drum bell book desk door lamp ring ship boat road hill lake sand rock gold iron silk wool coat shoe sock belt hand foot nose face king seed root nest cave farm park city camp fire
+apple mango grape lemon peach melon berry olive onion bread honey sugar spice candy pizza pasta tiger zebra horse sheep mouse whale shark eagle robin snake camel panda koala river ocean beach cloud storm stone field plant grass chair table clock phone piano flute train plane truck house roof wall glass plate spoon knife brush paint paper chalk crown pearl coral flame frost smile heart dream music dance light night
+banana orange papaya cherry carrot potato tomato pepper garlic ginger butter cheese cookie rabbit monkey donkey turtle parrot pigeon salmon spider beetle jungle desert island valley forest meadow garden flower summer winter spring autumn sunset planet rocket bridge castle window mirror pillow candle basket bottle ladder hammer pencil eraser violin guitar silver copper marble velvet cotton jacket helmet pocket ribbon
+pumpkin spinach avocado apricot coconut biscuit pancake dolphin penguin giraffe leopard buffalo peacock sparrow lobster octopus volcano glacier thunder rainbow sunrise morning evening holiday journey library kitchen balcony chimney blanket curtain lantern compass diamond emerald crystal feather blossom orchard harbour village station airport bicycle tractor captain
+elephant kangaroo squirrel flamingo tortoise mushroom broccoli cucumber sandwich dumpling mountain sunshine midnight twilight starfish seahorse backpack umbrella notebook calendar painting necklace bracelet treasure festival carnival fountain windmill hospital treehouse
+`;
+export const WORDS = {};
+for (const w of list.trim().split(/\s+/)) (WORDS[w.length] ||= []).push(w.toUpperCase());
